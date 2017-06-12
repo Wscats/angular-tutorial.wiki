@@ -583,7 +583,8 @@ app.controller('myController', function (movieTitle) {
 6. 基于服务器通信数据
 
 
-###通过事件通信数据
+### 通过事件通信数据
+
 $broadcast:向下(子)广播事件
 ```javascript
 $scope.$broadcast('事件名字', '传递的值');
