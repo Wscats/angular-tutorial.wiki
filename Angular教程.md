@@ -199,7 +199,7 @@ $scope.age = 18
 ```
 angular表达式可以显示$scope定义的数据类型
 
-**字符串**
+### 字符串
 ```html
 //model
 $scope.str = "Hello Oaoafly";
@@ -207,7 +207,7 @@ $scope.str = "Hello Oaoafly";
 <p>{{str}}<p>
 ```
 
-**数字**
+### 数字
 ```html
 //model
 $scope.num = 520;
@@ -215,7 +215,7 @@ $scope.num = 520;
 <p>{{num}}<p>
 ```
 
-**数组**
+### 数组
 ```html
 //model
 $scope.arr = ["Hello,"Oaoafly"];
@@ -223,7 +223,7 @@ $scope.arr = ["Hello,"Oaoafly"];
 <p>{{arr[1]}}<p>
 ```
 
-**布尔值**
+### 布尔值
 ```html
 //model
 $scope.bool = true;
@@ -231,7 +231,7 @@ $scope.bool = true;
 <p>{{bool?"Oaoafly":"Wscats"}}<p>
 ```
 
-**对象**
+### 对象
 ```html
 //model
 $scope.obj = {
