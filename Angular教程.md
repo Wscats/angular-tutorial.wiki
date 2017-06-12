@@ -827,9 +827,11 @@ scope: {
 
 
 ## 封装swiper的组件
+我们可以使用指令`directive`或者组件`component`方法来封装swiper的组件
 [下载Swiper完整安装包](https://pan.baidu.com/s/1kVBLmmF)
 1. 把插件的html和css部分放在，templateUrl模板里面(视图)
 2. 把插件的js部分放在link函数里面(逻辑)
+
 [Angular封装swiper轮播图组件](https://wscats.github.io/angular-tutorial/angular%E5%B0%81%E8%A3%85swiper%E8%BD%AE%E6%92%AD%E5%9B%BE%E7%BB%84%E4%BB%B6.html)
 
 ## 语法
@@ -889,7 +891,7 @@ $scope.name = 'wSsCat';
 ```
 
 ### json
-json过滤器可以把一个js对象格式化为json字符串，没有参数,作用就和我们熟悉的`JSON.stringify()`一样
+json过滤器可以把一个js对象格式化为json字符串，没有参数,作用就和我们熟悉的`JSON.stringify()`一样，一般用于调试
 ```javascript
 <p>{{obj|json}}</p>
 ```
@@ -915,6 +917,8 @@ View
 |date|接受时间戳格式，处理成常用的时间格式|
 |number|精确到就是小数点后几位|
 
+[Angular内置过滤器](https://wscats.github.io/angular-tutorial/angular%E8%87%AA%E5%B8%A6%E8%BF%87%E6%BB%A4%E5%99%A8.html)
+
 ## 自定义过滤器
 ```javascript
 app.filter("过滤器名字",function("服务")){
@@ -923,3 +927,4 @@ app.filter("过滤器名字",function("服务")){
 	}
 }
 ```
+[Angular自定义关键词检索过滤器](https://wscats.github.io/angular-tutorial/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%85%B3%E9%94%AE%E8%AF%8D%E6%A3%80%E7%B4%A2%E8%BF%87%E6%BB%A4%E5%99%A8(%E7%AE%80%E7%89%88).html)
