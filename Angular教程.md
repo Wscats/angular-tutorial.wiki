@@ -802,6 +802,41 @@ false和{}是比较常用，默认scope就是false
 {{num|过滤器的名字:参数}}
 ```
 
+### currency
+```javascript
+Model
+$scope.num = 100000;
+View
+<p>{{num|currency : '¥'}}</p>
+```
+
+### date
+```
+Model
+$scope.date = 1477966081000;//时间戳(精确到毫秒)
+View
+<p>{{date|date:'yyyy/MM/dd hh:mm:ss EEEE'}}</p>
+```
+
+### orderBy&&filter
+```
+//Model
+$scope.names = [{
+	name: 'Wscats',
+	id: 1
+}, {
+	name: 'Oaoafly',
+	id: 3
+}, {
+	name: 'Windiest',
+	id: 2
+}];
+//View
+<ul>
+     <li ng-repeat="name in names|filter:filter|orderBy:'id':orderBy">{{name.name}}</li>
+</ul>
+```
+
 |filter|methods|
 |-|-|
 |currency|currency:"货币符号"|
