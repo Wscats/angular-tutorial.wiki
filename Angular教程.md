@@ -335,6 +335,8 @@ angular写了一套新属性称为指令的东西来扩展HTML，可以理解为
 |ng-switch|规定显示或隐藏子元素的条件|
 |ng-transclude|规定填充的目标位置|
 |ng-value|规定 input元素的值|
+
+
 [Angular内置指令DEMO](https://wscats.github.io/angular-tutorial/Angular内置指令.html)
 [详情可参考文档](http://www.runoob.com/angularjs/angularjs-reference.html)
 
