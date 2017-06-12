@@ -134,6 +134,7 @@ angular.module("demo",[])
 	.controller("winds",["$scope",function($scope){
 	}]);
 ```
+[Angular控制器DEMO](https://wscats.github.io/angular-tutorial/angular控制器.html)
 
 ## MVC MVVM
 MVC是一种使用 **MVC**（Model View Controller 模型-视图-控制器）设计模式，该模型的理念被许多框架所吸纳，比如，后端框架（Struts、Spring MVC等）、前端框架（Angular、Backbone等）
@@ -334,8 +335,8 @@ angular写了一套新属性称为指令的东西来扩展HTML，可以理解为
 |ng-switch|规定显示或隐藏子元素的条件|
 |ng-transclude|规定填充的目标位置|
 |ng-value|规定 input元素的值|
-
-[详情可参考菜鸟教程文档](http://www.runoob.com/angularjs/angularjs-reference.html)
+[Angular内置指令DEMO](https://wscats.github.io/angular-tutorial/Angular内置指令.html)
+[详情可参考文档](http://www.runoob.com/angularjs/angularjs-reference.html)
 
 ## 双向绑定
 Angular实现了双向绑定机制。所谓的**双向绑定**，无非是从界面的操作能实时反映到数据，数据的变更能实时展现到界面。即数据模型（Model）和视图（View）之间的双向绑定
