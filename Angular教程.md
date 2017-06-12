@@ -421,6 +421,7 @@ $http({
 **注意**POST请求跟jQ是不一样的，jQ是返回字符串，ng返回对象，引入一个ngPost来去改写
 
 ### $sce
+处理html为安全字符的一个服务
 
 ng-bind-html输出html格式,配合$sce服务
 ```html
@@ -429,6 +430,12 @@ ng-bind-html输出html格式,配合$sce服务
 //model
 $scope.html = "<p>Hello Wscat</p>";
 $scope.html = $sce.trustAsHtml($scope.html)
+```
+
+## $fiter服务
+这个服务可以注入到过滤器或者控制器里面
+```javascript
+$filter("过滤器名字")("处理的数据","过滤器的参数")
 ```
 
 ### $location
@@ -813,19 +820,4 @@ app.filter("过滤器名字",function("服务")){
 		return "返回处理完的值"
 	}
 }
-```
-
-## $fiter服务
-这个服务可以注入到过滤器或者控制器里面
-```javascript
-$filter("过滤器名字")("处理的数据","过滤器的参数")
-```
-
-## $sce服务
-处理html为安全字符的一个服务
-```javascript
-JS:
-$scope.html = $sce.trustAsHtml("html结构")
-HTML:
-ng-bind-html = "html"
 ```
