@@ -785,11 +785,46 @@ jQlite是jQuery的小型版本，两者是不冲突，下面就是jQlite的接�
 获取该组件父节点的属性值，注意replace的取值，如果要拿组件replace的属性值最好把replace设置为`replace:false`
 因为要获取自定义组件标签上的属性值，这样才有意义
 
-## scope
+### scope
 1. true:除了第一次绑定的时候，父能影响子，子不能影响父
 2. false:父子之间相互影响
 3. {}:父子互不影响，就是独立作用域
 false和{}是比较常用，默认scope就是false
+
+**=**
+
+双向数据绑定，注意此时name属性值的变量要带`{{}}`
+```javascript
+<wsscat2 name="{{name}}"></wsscat2>
+```
+
+```javascript
+scope: {
+     name:"="
+},
+```
+
+**@**
+
+当方向影响，父能影响子，但子不能影响父
+`<wsscat2 name="name"></wsscat2>`
+
+```javascript
+scope: {
+     name:"@"
+},
+```
+一定要把绑定的值放在属性上面作为媒介
+属性值不能设置为如`data-name`的`data-`前缀的值
+如果是设置为`abc-name`等格式
+组件里面`scope`属性传递的对象，里面的name属性值要遵守驼峰的写法
+
+```javascript
+scope: {
+     name:"@abcName"
+},
+```
+
 
 ## 封装swiper的组件
 [下载Swiper完整安装包](https://pan.baidu.com/s/1kVBLmmF)
