@@ -795,14 +795,16 @@ false和{}是比较常用，默认scope就是false
 [下载Swiper完整安装包](https://pan.baidu.com/s/1kVBLmmF)
 1. 把插件的html和css部分放在，templateUrl模板里面(视图)
 2. 把插件的js部分放在link函数里面(逻辑)
+[Angular封装swiper轮播图组件](https://wscats.github.io/angular-tutorial/angular%E5%B0%81%E8%A3%85swiper%E8%BD%AE%E6%92%AD%E5%9B%BE%E7%BB%84%E4%BB%B6.html)
 
-## filter
+## 语法
 过滤器可以通过一个管道字符（|）和一个过滤器添加到表达式中
 ```javascript
 {{num|过滤器的名字:参数}}
 ```
 
 ### currency
+可以在后面接上其他参数来更改货币符号
 ```javascript
 Model
 $scope.num = 100000;
@@ -811,16 +813,21 @@ View
 ```
 
 ### date
-```
+```javascript
 Model
 $scope.date = 1477966081000;//时间戳(精确到毫秒)
 View
 <p>{{date|date:'yyyy/MM/dd hh:mm:ss EEEE'}}</p>
 ```
 
-### orderBy&&filter
-```
+### orderBy和filter和limitTo
+1. `orderBy`接受一个布尔值，实现排序
+2. `filter`可以接受字符串，即需要筛选的键值名，也可以接受一个对象，实现筛选
+3. `limitTo`接受两个数字，第一个数字是长度，第二个是索引值，可以用在数组也可以用在字符串截取上
+```javascript
 //Model
+$scope.filter = "name";
+$scope.orderBy = true;
 $scope.names = [{
 	name: 'Wscats',
 	id: 1
@@ -833,8 +840,32 @@ $scope.names = [{
 }];
 //View
 <ul>
-     <li ng-repeat="name in names|filter:filter|orderBy:'id':orderBy">{{name.name}}</li>
+     <li ng-repeat="name in names|filter:filter|orderBy:'id':orderBy|limitTo:2">{{name.name}}</li>
 </ul>
+```
+
+### uppercase和lowercase
+```javascript
+//Model
+$scope.name = 'wSsCat';
+//View
+<p>{{name|uppercase}}</p>
+<p>{{name|lowercase}}</p>
+```
+
+### json
+json过滤器可以把一个js对象格式化为json字符串，没有参数,作用就和我们熟悉的`JSON.stringify()`一样
+```javascript
+<p>{{obj|json}}</p>
+```
+
+### number
+number过滤器可以为一个数字加上千位分割，像这样，123,456,789，同时接收一个参数，可以指定小float类型保留几位小数
+```javascript
+Model
+$scope.num = 100000;
+View
+<p>{{num|number:2}}</p>
 ```
 
 |filter|methods|
